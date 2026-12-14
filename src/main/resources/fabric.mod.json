@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "dtappy",
+  "version": "${version}",
+  "name": "Dtappy",
+  "description": "Cozy D-Tab Helper: Obsidian + 2 Crystals per Hotkey.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["net.dtappy.DTappyMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
